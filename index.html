@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Zhe Zhou — academic homepage">
   <title>Zhe Zhou</title>
+  <meta name="description" content="Zhe Zhou is a Computer Science undergraduate at the University of Washington working on post-training for language and vision-language models.">
+  <meta property="og:title" content="Zhe Zhou">
+  <meta property="og:description" content="Post-training for language and vision-language models. University of Washington.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -17,13 +19,7 @@
     <aside class="sidebar" aria-label="Profile">
       <div class="identity">
         <div class="avatar-wrap">
-          <img
-            class="avatar"
-            src="https://avatars.githubusercontent.com/u/181807994?v=4"
-            alt="Portrait of Zhe Zhou"
-            width="120"
-            height="120"
-          >
+          <img class="avatar" src="https://avatars.githubusercontent.com/u/181807994?v=4" alt="Portrait of Zhe Zhou" width="120" height="120">
         </div>
         <h1 class="name">Zhe Zhou</h1>
         <p class="role">CS Undergraduate</p>
@@ -32,45 +28,140 @@
       </div>
 
       <nav class="nav" aria-label="Page sections">
-        <ul id="nav-list"></ul>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#education">Education</a></li>
+        </ul>
       </nav>
 
-      <div class="contact-links" id="contact-links"></div>
+      <div class="contact-links">
+        <a href="mailto:zhou1106@uw.edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email</a>
+        <a href="https://scholar.google.ca/citations?user=kY9YEmIAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Scholar</a>
+        <a href="https://github.com/zhezhou1106" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.020-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
+      </div>
     </aside>
 
     <main id="main" class="content">
       <section id="about" class="section">
         <h2 class="section-title">About</h2>
-        <div id="about-content" class="prose"></div>
+        <div class="prose">
+          <p>I am a senior studying Computer Science at the <a href="https://www.cs.washington.edu/">University of Washington</a>. I work on <strong>post-training</strong> for language and vision-language models: how a general model becomes good at a specific capability, such as spatial reasoning, and how we can tell whether training really changed what the model does.</p>
+          <p>I currently work on self-distillation for spatial reasoning in <a href="https://ranjaykrishna.com/">Ranjay Krishna</a>'s group, with Mahtab Bigverdi and Linjie Li. Before that, I was at <a href="https://h2lab.cs.washington.edu/">H2Lab</a> (PI: Hannaneh Hajishirzi), where I worked with Tianhua Tao on reward-hacking monitors in RL post-training. I also work with William Yijiang Li (UC San Diego) on reasoning-based image retrieval and on environments for multi-agent, long-horizon reinforcement learning, and I contribute to <a href="https://index.openrsi.foundation/index.html">OpenRSI</a>, an open project on recursive self-improvement.</p>
+          <p>I am applying to PhD programs for Fall 2027.</p>
+        </div>
+        <ul class="tag-list" aria-label="Research interests">
+          <li>LLM &amp; VLM post-training</li>
+          <li>Self-distillation</li>
+          <li>Spatial reasoning</li>
+          <li>Reward hacking &amp; monitoring</li>
+          <li>Self-improving AI</li>
+          <li>Long-horizon &amp; multi-agent RL</li>
+        </ul>
       </section>
 
-      <section id="research" class="section">
-        <h2 class="section-title">Research Interests</h2>
-        <ul id="interests-list" class="tag-list"></ul>
+      <section id="news" class="section">
+        <h2 class="section-title">News</h2>
+        <ul class="news-list">
+          <li><span class="news-date">Oct 2026</span><span>Two papers accepted at NeurIPS 2026 workshops: on monitor readouts in RL post-training (FLLMPT) and on relearning in test-time continual learning (TTCL).</span></li>
+          <li><span class="news-date">Aug 2026</span><span>Preprint on the positional consistency of LLM ordinal classifiers is on arXiv.</span></li>
+          <li><span class="news-date">Apr 2026</span><span>Joined Ranjay Krishna's group at UW to work on self-distillation for spatial reasoning.</span></li>
+          <li><span class="news-date">Jan 2026</span><span>Joined H2Lab at UW.</span></li>
+        </ul>
       </section>
 
       <section id="publications" class="section">
         <h2 class="section-title">Publications</h2>
-        <div id="publications-list" class="entry-list"></div>
+        <div class="entry-list">
+          <article class="entry">
+            <h3 class="entry-title">A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control</h3>
+            <p class="entry-meta"><strong class="me">Zhe Zhou</strong>, Tianhua Tao</p>
+            <p class="entry-meta"><span class="entry-venue">NeurIPS 2026 Workshop</span>Foundations of LLM Post-Training in Changing Environments · Poster</p>
+            <p class="entry-description">A monitor inside the RL reward can read near zero whether the policy reward-hacks 10% or over 90% of the time, so a low readout alone is not evidence that the behavior is under control.</p>
+            <div class="entry-links">
+              <a href="https://arxiv.org/abs/2610.03458" target="_blank" rel="noopener noreferrer">arXiv</a>
+              <a href="https://github.com/zhezhou1106/spoof-cost" target="_blank" rel="noopener noreferrer">Code</a>
+            </div>
+          </article>
+          <article class="entry">
+            <h3 class="entry-title">Binding-Specific Relearning Savings for Test-Time Continual Learning</h3>
+            <p class="entry-meta"><strong class="me">Zhe Zhou</strong></p>
+            <p class="entry-meta"><span class="entry-venue">NeurIPS 2026 Workshop</span>Towards Test-Time Continual Learning Agents · Poster</p>
+            <p class="entry-description">A fact a model once learned is relearned faster after partial forgetting, so current accuracy can underestimate what prior experience left behind.</p>
+            <div class="entry-links">
+              <a href="https://arxiv.org/abs/2610.22381" target="_blank" rel="noopener noreferrer">arXiv</a>
+              <a href="https://github.com/zhezhou1106/relearning-savings" target="_blank" rel="noopener noreferrer">Code</a>
+            </div>
+          </article>
+          <article class="entry">
+            <h3 class="entry-title">Are LLMs Positionally Consistent Ordinal Classifiers? A Systematic Evaluation</h3>
+            <p class="entry-meta">Yu Wang, <strong class="me">Zhe Zhou</strong>, Menglin Liu, Ge Shi</p>
+            <p class="entry-meta"><span class="entry-venue">Preprint</span>Under review</p>
+            <p class="entry-description">Label order, demonstration order and demonstration placement all shift the predictions of ten frontier LLMs on ordinal classification; accuracy and stability often disagree.</p>
+            <div class="entry-links">
+              <a href="https://arxiv.org/abs/2608.08869" target="_blank" rel="noopener noreferrer">arXiv</a>
+            </div>
+          </article>
+        </div>
       </section>
 
-      <section id="projects" class="section">
-        <h2 class="section-title">Projects</h2>
-        <div id="projects-list" class="entry-list"></div>
+      <section id="research" class="section">
+        <h2 class="section-title">Research</h2>
+        <div class="entry-list">
+          <article class="entry">
+            <h3 class="entry-title">Self-distillation for spatial reasoning</h3>
+            <p class="entry-meta">Ranjay Krishna's group, UW · Apr 2026 – present · with Mahtab Bigverdi, Linjie Li</p>
+            <p class="entry-description">A vision-language model teaches itself from privileged answers, reasoning or depth maps. After training, Qwen3-VL-8B outperforms the 4× larger Qwen3-VL-32B on depth reasoning. We study where the training signal breaks: shortcuts in the data, and a teacher that drifts toward the student's reasoning.</p>
+          </article>
+          <article class="entry">
+            <h3 class="entry-title">Reward-hacking monitors in RL post-training</h3>
+            <p class="entry-meta">H2Lab, UW · Jan – Oct 2026 · with Tianhua Tao</p>
+            <p class="entry-description">Trained Llama-3.1-8B with GRPO against monitors in the reward and showed their readouts do not track how often the policy hacks. Earlier, tested URL metadata as a routing signal for mixture-of-experts pretraining.</p>
+          </article>
+          <article class="entry">
+            <h3 class="entry-title">Reasoning-based image retrieval</h3>
+            <p class="entry-meta">with William Yijiang Li (UC San Diego) · Feb 2026 – present</p>
+            <p class="entry-description">A training-data pipeline for retrieval that needs perception, knowledge and reasoning (a monkey + “what does this eat?” → a banana), built over a ~306M-image index.</p>
+          </article>
+          <article class="entry">
+            <h3 class="entry-title">Social game environments for multi-agent RL</h3>
+            <p class="entry-meta">UCSD–UW collaboration · Oct 2025 – present · with William Yijiang Li, Yichen Feng</p>
+            <p class="entry-description">A suite of 200+ social-deduction, negotiation and puzzle games for training one language-model policy across long-horizon, multi-agent tasks.</p>
+            <div class="entry-links">
+              <a href="https://socialgamelab.github.io/social_game_webpage/" target="_blank" rel="noopener noreferrer">Match Room</a>
+            </div>
+          </article>
+        </div>
       </section>
 
       <section id="education" class="section">
         <h2 class="section-title">Education</h2>
-        <div id="education-list" class="entry-list"></div>
+        <div class="entry-list">
+          <article class="entry">
+            <h3 class="entry-title">B.S. in Computer Science</h3>
+            <p class="entry-meta">University of Washington, Paul G. Allen School of Computer Science &amp; Engineering · 2023 – 2027 (expected)</p>
+          </article>
+        </div>
       </section>
 
       <footer class="footer">
-        <p>Last updated <span id="last-updated"></span></p>
+        <p>Last updated November 2026</p>
       </footer>
     </main>
   </div>
 
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
+  <script>
+    // Highlight the nav link of the section in view.
+    const links = document.querySelectorAll(".nav a");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
+      });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    document.querySelectorAll("main section").forEach((s) => observer.observe(s));
+  </script>
 </body>
 </html>
